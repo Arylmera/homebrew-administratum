@@ -3,9 +3,9 @@
 cask "administratum" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.15.0"
-  sha256 arm:   "4561cb2fe018e8aa6ef5137747c130877429f79f892aa129ab75b61bf4c25999",
-         intel: "e0b176d73c547c4dcddb330636e8199039d06450bad11633ab68a0e39f419dae"
+  version "0.16.0"
+  sha256 arm:   "cb15b6ad4d6b7508fb1f84fb39bd31155ad3a92a00f6d7943cb34a0ed60a6d86",
+         intel: "47138ecddbf5a5c192cc7fce1f346c895b15a75966263469c2e99468e35d3ce7"
 
   url "https://github.com/Arylmera/Administratum/releases/download/v#{version}/Administratum_#{version}_#{arch}.dmg"
   name "Administratum"
